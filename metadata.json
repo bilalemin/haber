@@ -1,0 +1,6 @@
+{
+  "name": "خەۋەر تەھلىل ئوركېستراتورى",
+  "description": "9 باسقۇچلۇق خەۋەر يىغىش، مەنبە تەكشۈرۈش، شەرقىي تۈركىستان نۇقتىسىدىن ئىستراتېگىيەلىك تەھلىل قىلىش، ئەدەبىي ئۇيغۇرچە تەرجىمە ۋە HTML5 دوكلات ئوركېستراتورى.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

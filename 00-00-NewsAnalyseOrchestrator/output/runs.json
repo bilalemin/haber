@@ -1,0 +1,42 @@
+[
+  {
+    "runId": "run-1796478808978",
+    "startedAt": "2026-12-05T13:53:28.978Z",
+    "finishedAt": "2026-12-05T13:53:58.771Z",
+    "status": "completed",
+    "sourceCount": 10,
+    "articleCount": 9,
+    "reportFile": "report-run-1796478808978.html",
+    "markdownFile": "news-run-1796478808978.md"
+  },
+  {
+    "runId": "run-1796478461046",
+    "startedAt": "2026-12-05T13:47:41.046Z",
+    "finishedAt": "2026-12-05T13:48:15.134Z",
+    "status": "completed",
+    "sourceCount": 3,
+    "articleCount": 6,
+    "reportFile": "report-run-1796478461046.html",
+    "markdownFile": "news-run-1796478461046.md"
+  },
+  {
+    "runId": "run-1796478151551",
+    "startedAt": "2026-12-05T13:42:31.551Z",
+    "finishedAt": "2026-12-05T13:43:03.703Z",
+    "status": "completed",
+    "sourceCount": 3,
+    "articleCount": 6,
+    "reportFile": "report-run-1796478151551.html",
+    "markdownFile": "news-run-1796478151551.md"
+  },
+  {
+    "runId": "run-1796478091644",
+    "startedAt": "2026-12-05T13:41:31.644Z",
+    "finishedAt": "2026-12-05T13:42:04.268Z",
+    "status": "completed",
+    "sourceCount": 3,
+    "articleCount": 6,
+    "reportFile": "report-run-1796478091644.html",
+    "markdownFile": "news-run-1796478091644.md"
+  }
+]
